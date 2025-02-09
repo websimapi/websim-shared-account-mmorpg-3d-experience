@@ -1,4 +1,4 @@
-import * as THREE from 'three';
+import * as THREE from 'https://cdn.skypack.dev/three';
 
 let scene, camera, renderer, cube, animationId;
 let username = 'Guest';
@@ -100,6 +100,7 @@ function initLogin() {
     if (usernameInput.value.trim() !== '') {
       username = usernameInput.value.trim();
       loginOverlay.style.display = 'none';
+      startExperience();
     }
   });
 
@@ -107,19 +108,18 @@ function initLogin() {
     if (e.key === 'Enter' && usernameInput.value.trim() !== '') {
       username = usernameInput.value.trim();
       loginOverlay.style.display = 'none';
+      startExperience();
     }
   });
 }
 
-// Start the experience only after login
+// Start the experience after login
 function startExperience() {
   init();
   animate();
 }
 
-// Initialize login then start
+// Initialize login then wait for user
 document.addEventListener('DOMContentLoaded', () => {
   initLogin();
 });
-  
-// For future MMORPG functionality, networking and shared state can be handled here...
