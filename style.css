@@ -1,0 +1,95 @@
+/* Reset & Base styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* 3D Canvas styling */
+#webgl-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Login Overlay styling */
+#login-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+#login-box {
+  background: #222;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  color: #eee;
+}
+
+#login-box input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+/* Chat Panel Styling */
+#chat-panel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 300px;
+  max-height: 50%;
+  background: rgba(20, 20, 20, 0.8);
+  color: #fff;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+}
+
+#chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  font-size: 0.9em;
+}
+
+#chat-panel input, #chat-panel button {
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+#chat-panel input {
+  flex: 1;
+  border-top: 1px solid #333;
+}
+
+#chat-panel button {
+  background: #444;
+  cursor: pointer;
+  border-top: 1px solid #333;
+  transition: background 0.3s ease;
+}
+
+#chat-panel button:hover {
+  background: #555;
+}
